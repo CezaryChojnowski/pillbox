@@ -45,3 +45,18 @@
 3. Kaskada aktualizuje się — Briviact teraz starczy krócej, deadline kolejnego zakupu wcześniej, kolor karty zmienia się z zielonego na bursztynowy
 4. Magda widzi w karcie „Stan zapasów": Briviact „Kupić do: 18.10.2026" zamiast „16.04.2027"
 5. W kalendarzu zapisuje przypomnienie na 11.10 → SMS do sąsiadki
+
+### Scenariusz 1.3 — Lekarz mamy zmienia dawkowanie
+
+**Cel:** Aktualizacja planu po zmianie zaleceń lekarza.
+
+**Kontekst:** Mama była u neurologa. Lekarz zmienił Briviact z 50 mg 2×rano + 2×wieczór na 50 mg 3×rano + 2×wieczór (łącznie z 4 do 5 tabletek dziennie). Mama dzwoni do Magdy z relacją.
+
+**Przebieg:**
+1. Magda otwiera Pillbox, klika „Edytuj" przy Briviacie
+2. W sekcji „Dawkowanie" zmienia liczbę przy „Rano": 2 → 3 (Wieczór bez zmian)
+3. W polu „Notatka" wpisuje: „od 06.05.2026 — zmiana po wizycie u dr X"
+4. Klika „Zwiń"
+5. Kaskada przelicza się natychmiast — Briviact starcza krócej, deadline zakupu przesuwa się wcześniej
+6. Magda widzi w kaskadzie: Briviact awansował w kolejności wyczerpania (z 4. miejsca na 2.)
+7. Otwiera „Symulator zakupów" → klika ponownie „Wylicz pełny cykl" → dostaje skorygowane ilości na kolejną wizytę w aptece
