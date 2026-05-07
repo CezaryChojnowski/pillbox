@@ -32,3 +32,16 @@
 7. W aptece kupuje wszystko za jednym zamachem
 8. Po powrocie do tych samych pól „Dokupione" wpisuje rzeczywiste ilości (jeśli różne od planowanych — np. apteka miała tylko 30 zamiast 80)
 9. Kaskada się aktualizuje — Magda widzi nowy obraz: które leki starczą do marca, które trzeba uzupełnić wcześniej
+
+### Scenariusz 1.2 — Sąsiadka kupiła mniej niż planowano
+
+**Cel:** Aktualizacja planu po niepełnym zakupie + planowanie domknięcia.
+
+**Kontekst:** Sąsiadka miała kupić 60 tabletek Briviactu, apteka miała tylko 30. Magda dostaje SMS „kupiłam 30, reszta za tydzień jak przyjdą".
+
+**Przebieg:**
+1. Magda otwiera Pillbox
+2. W „Symulatorze zakupów" przy Briviacie zmienia pole „Dokupione" z planowanych 60 na rzeczywiste 30
+3. Kaskada aktualizuje się — Briviact teraz starczy krócej, deadline kolejnego zakupu wcześniej, kolor karty zmienia się z zielonego na bursztynowy
+4. Magda widzi w karcie „Stan zapasów": Briviact „Kupić do: 18.10.2026" zamiast „16.04.2027"
+5. W kalendarzu zapisuje przypomnienie na 11.10 → SMS do sąsiadki
