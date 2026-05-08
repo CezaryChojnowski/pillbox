@@ -60,3 +60,31 @@
 5. Kaskada przelicza się natychmiast — Briviact starcza krócej, deadline zakupu przesuwa się wcześniej
 6. Magda widzi w kaskadzie: Briviact awansował w kolejności wyczerpania (z 4. miejsca na 2.)
 7. Otwiera „Symulator zakupów" → klika ponownie „Wylicz pełny cykl" → dostaje skorygowane ilości na kolejną wizytę w aptece
+
+---
+
+## Persona 2: Tomek, 45 — sam się leczy
+
+**Profil:** Architekt z własną pracownią, dużo podróżuje (Polska + Europa). Padaczka rozpoznana 7 lat temu, kontrola pełna, 4 leki codziennie. Programistyczny mindset — eksport JSON, kontrola nad danymi, brak chmury bez zgody.
+
+**Czego nie chce:** Wozić ze sobą za dużo tabletek, ale jeszcze bardziej nie chce zostać bez leku za granicą.
+
+**Sposób korzystania:** Laptop w domu, telefon w podróży. Synchronizacja przez eksport JSON → mail do siebie → import na drugim urządzeniu.
+
+### Scenariusz 2.1 — Pakowanie na 10-dniowy wyjazd służbowy
+
+**Cel:** Zabranie tabletek co do sztuki — bez nadmiaru i bez deficytu.
+
+**Kontekst:** Niedziela wieczór. Tomek pakuje walizkę, wyjeżdża jutro do Berlina na 10 dni.
+
+**Przebieg:**
+1. Tomek otwiera Pillbox
+2. Wchodzi w funkcję „Ile na wyjazd?"
+3. Wpisuje: liczba dni = 10, bufor = +3 dni
+4. Aplikacja pokazuje listę:
+   - Briviact 50 mg — 52 tab (4/dzień × 13 dni)
+   - Lacosamid 100 mg — 26 tab (2/dzień × 13 dni)
+   - itd.
+5. Tomek wkłada do organizera podróżnego dokładnie tyle ile potrzeba
+6. Po powrocie otwiera Pillbox, klika „Wracam z wyjazdu" → opcjonalnie wpisuje, ile mu zostało (np. zostały 4 Briviacty bo wrócił dzień wcześniej)
+7. Aplikacja aktualizuje stan zapasu w domu: odejmuje tabletki zużyte podczas wyjazdu, dodaje z powrotem niewykorzystane
