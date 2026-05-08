@@ -88,3 +88,20 @@
 5. Tomek wkłada do organizera podróżnego dokładnie tyle ile potrzeba
 6. Po powrocie otwiera Pillbox, klika „Wracam z wyjazdu" → opcjonalnie wpisuje, ile mu zostało (np. zostały 4 Briviacty bo wrócił dzień wcześniej)
 7. Aplikacja aktualizuje stan zapasu w domu: odejmuje tabletki zużyte podczas wyjazdu, dodaje z powrotem niewykorzystane
+
+### Scenariusz 2.2 — Symulacja „co jeśli" przed wyjazdem do Australii (3 tygodnie)
+
+**Cel:** Sprawdzenie, czy zapas w domu wystarczy po powrocie + decyzja o zakupie przed wyjazdem.
+
+**Kontekst:** Tomek leci 5 lipca, wraca 26 lipca. 22 dni z domu. Chce sprawdzić, czy 27 lipca będzie miał czym brać leki w domu i czy zdąży kupić co potrzeba przed wyjazdem.
+
+**Przebieg:**
+1. Tomek otwiera Pillbox
+2. Wchodzi w funkcję „Planuj wyjazd"
+3. Wpisuje: data wyjazdu 5.07, data powrotu 26.07, bufor +5 dni
+4. Aplikacja pokazuje dwa widoki:
+   - **Na wyjazd zabierz:** lista 4 leków × tabletki potrzebne na 27 dni (22 dni + 5 bufora)
+   - **W domu po powrocie:** dla każdego leku pokazuje stan zapasu na 27 lipca i datę kiedy się skończy
+5. Aplikacja sygnalizuje: „Dla Briviactu zapas w domu wystarczy do 30 lipca. Kup przed wyjazdem (do 4.07) lub od razu po powrocie."
+6. Tomek dostaje 2 listy: pakowanie + zakupy do zrobienia przed wyjazdem
+7. Decyduje: kupuję Briviact 1 lipca, pakuję wyjazdowe tabletki 4 lipca
