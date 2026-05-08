@@ -105,3 +105,16 @@
 5. Aplikacja sygnalizuje: „Dla Briviactu zapas w domu wystarczy do 30 lipca. Kup przed wyjazdem (do 4.07) lub od razu po powrocie."
 6. Tomek dostaje 2 listy: pakowanie + zakupy do zrobienia przed wyjazdem
 7. Decyduje: kupuję Briviact 1 lipca, pakuję wyjazdowe tabletki 4 lipca
+
+### Scenariusz 2.3 — Awaria telefonu / migracja na nowe urządzenie
+
+**Cel:** Kontrola nad danymi, niezależność od chmury.
+
+**Kontekst:** Tomek zgubił telefon. Kupuje nowy. Chce odzyskać plan leków.
+
+**Przebieg:**
+1. Co tydzień Tomek robi „Eksportuj JSON" i wysyła plik na własny mail (rytuał zaufania)
+2. Na nowym telefonie otwiera pillbox.app — aplikacja jest pusta lub pokazuje plan domyślny
+3. Klika „Wczytaj plik" → wybiera ostatni eksport z maila
+4. Plan się odtwarza — wszystkie leki, dawki, daty, zapasy, notatki
+5. Aktualizuje pola „Zapas" do bieżącego stanu (eksport mógł być sprzed tygodnia)
