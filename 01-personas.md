@@ -118,3 +118,30 @@
 3. Klika „Wczytaj plik" → wybiera ostatni eksport z maila
 4. Plan się odtwarza — wszystkie leki, dawki, daty, zapasy, notatki
 5. Aktualizuje pola „Zapas" do bieżącego stanu (eksport mógł być sprzed tygodnia)
+
+---
+
+## Persona 3: Pani Krystyna, 71 — sama, samodzielnie
+
+**Profil:** Emerytowana nauczycielka, 6 leków (kardiologia, cukrzyca, tarczyca). Córka w Niemczech. Pani Krystyna sama jeździ do apteki — auto ma. Lubi planować z wyprzedzeniem.
+
+**Czego nie chce:** Jeździć do apteki częściej niż raz na 2 miesiące, dzwonić do córki o pomoc, dzwonić w popłochu do lekarza po e-receptę, bo „skończyło się jutro".
+
+**Sposób korzystania:** Tablet (Lenovo, kupiony przez córkę), Wi-Fi w domu. Otwiera aplikację rano przy kawie.
+
+### Scenariusz 3.1 — Comiesięczne planowanie z kawą
+
+**Cel:** Regularne zaplanowanie najbliższych zakupów.
+
+**Kontekst:** Pierwszy poniedziałek miesiąca. Pani Krystyna sprawdza plan na najbliższe 2 miesiące.
+
+**Przebieg:**
+1. Otwiera Pillbox na tablecie
+2. Patrzy na sekcję „Stan zapasów" — 6 kart kolorowych
+3. Concor: czerwona krawędź („Pilne"), 18 dni, „Kupić do: 24.05.2026"
+4. Eutyrox: bursztynowa („Wkrótce"), 45 dni, „Kupić do: 20.06.2026"
+5. Pozostałe 4 leki: zielone („Stabilnie")
+6. Decyzja: w piątek pojadę do apteki, kupię Concor i Eutyrox razem
+7. Dla pewności otwiera „Symulator zakupów"
+8. Wpisuje przy Concor: 60 tab (opakowanie), przy Eutyrox: 100 tab (też pełne opakowanie)
+9. Sprawdza: po zakupie Concor starczy 4 miesiące, Eutyrox 6 miesięcy → super
