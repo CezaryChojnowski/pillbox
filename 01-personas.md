@@ -158,3 +158,29 @@
 3. W polu „Zapas (tab)" zmienia 23 → 22
 4. Klika „Zwiń"
 5. Kaskada się aktualizuje (deadline o 1 dzień wcześniej)
+
+### Scenariusz 3.3 — Stary plan ze szpitala (import danych z notatki córki)
+
+**Cel:** Pierwsza konfiguracja z pomocą zdalną.
+
+**Kontekst:** Córka pani Krystyny przygotowała listę leków w notatniku Google Docs i wyeksportowała do JSON-a. Wysłała mamie SMS-em link do pliku.
+
+**Przebieg:**
+1. Pani Krystyna otwiera link na tablecie, plik się ściąga
+2. W Pillboxie klika „Wczytaj plik" → wybiera pobrany JSON
+3. Plan się ładuje — 6 leków, dawki, ilości tabletek
+4. Pani Krystyna widzi gotowy plan, może zacząć korzystać
+
+---
+
+## To, czego aplikacja świadomie NIE robi
+
+- Nie przypomina o porze wzięcia tabletki
+- Nie śledzi czy pacjent wziął dawkę
+- Nie ostrzega o interakcjach lekowych
+- Nie sugeruje zmian dawkowania
+- Nie zamawia leków
+- Nie integruje się z e-receptą / IKP
+- Nie pokazuje reklam, nie zbiera analityki
+
+**Pillbox liczy logistykę. Resztę zostawiamy lekarzowi i pacjentowi.**
