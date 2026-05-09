@@ -145,3 +145,16 @@
 7. Dla pewności otwiera „Symulator zakupów"
 8. Wpisuje przy Concor: 60 tab (opakowanie), przy Eutyrox: 100 tab (też pełne opakowanie)
 9. Sprawdza: po zakupie Concor starczy 4 miesiące, Eutyrox 6 miesięcy → super
+
+### Scenariusz 3.2 — Tabletka się zgubiła (kot zjadł)
+
+**Cel:** Aktualizacja stanu zapasu w 30 sekund.
+
+**Kontekst:** Pani Krystyna upuściła tabletkę Bisocardu na podłogę. Kot pewnie zjadł. Nie chce, żeby kalkulacje były błędne.
+
+**Przebieg:**
+1. Otwiera Pillbox
+2. Klika „Edytuj" przy Bisocardzie
+3. W polu „Zapas (tab)" zmienia 23 → 22
+4. Klika „Zwiń"
+5. Kaskada się aktualizuje (deadline o 1 dzień wcześniej)
