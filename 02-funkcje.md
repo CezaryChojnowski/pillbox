@@ -19,3 +19,17 @@
 - **When** użytkownik klika w nazwę i wpisuje nowy tekst
 - **Then** nazwa zmienia się natychmiast w nagłówku
 - **And** zmiana zapisuje się automatycznie (auto-zapis)
+
+### FP-02: Reset planu do domyślnego
+
+**Jako** użytkownik
+**Chcę** przywrócić plan domyślny (przykład „Pacjentki")
+**Aby** zobaczyć jak działa aplikacja albo zacząć od znanego stanu
+
+**Kryteria akceptacji:**
+- **Given** dowolny aktualny plan
+- **When** użytkownik klika „Domyślne"
+- **Then** wyświetla się dialog potwierdzenia
+- **When** użytkownik potwierdza
+- **Then** plan zostaje zastąpiony domyślnym (5 leków: Resutrox, Briviact, Oxepilax 300, Oxepilax 600, Egzysta)
+- **And** wartości w polach „Dokupione" zostają wyzerowane
