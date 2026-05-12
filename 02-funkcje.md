@@ -33,3 +33,16 @@
 - **When** użytkownik potwierdza
 - **Then** plan zostaje zastąpiony domyślnym (5 leków: Resutrox, Briviact, Oxepilax 300, Oxepilax 600, Egzysta)
 - **And** wartości w polach „Dokupione" zostają wyzerowane
+
+### FP-03: Wyczyść plan (pusty start)
+
+**Jako** użytkownik
+**Chcę** usunąć wszystkie leki i zacząć od pustego planu
+**Aby** wprowadzić plan nowego pacjenta od zera
+
+**Kryteria akceptacji:**
+- **Given** plan z dowolną liczbą leków
+- **When** użytkownik klika „Pusty plan" i potwierdza
+- **Then** lista leków zostaje wyczyszczona
+- **And** pory dnia zostają zresetowane do domyślnych („Rano", „Wieczór")
+- **And** nazwa pacjenta zostaje ustawiona na „Nowy pacjent"
