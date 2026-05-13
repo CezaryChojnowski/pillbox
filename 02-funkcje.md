@@ -46,3 +46,15 @@
 - **Then** lista leków zostaje wyczyszczona
 - **And** pory dnia zostają zresetowane do domyślnych („Rano", „Wieczór")
 - **And** nazwa pacjenta zostaje ustawiona na „Nowy pacjent"
+
+### FP-04: Edycja „Dziś" (data referencyjna)
+
+**Jako** użytkownik
+**Chcę** ustawić ręcznie dzisiejszą datę
+**Aby** symulować przyszłe stany planu lub korygować błąd zegara systemowego
+
+**Kryteria akceptacji:**
+- **Given** plan z lekami i datami startu
+- **When** użytkownik zmienia wartość pola „Dziś" w nagłówku
+- **Then** wszystkie kalkulacje dni pozostałych (`daysLeft`) używają tej daty
+- **And** kolory pilności (czerwony/bursztynowy/zielony) odświeżają się natychmiast
