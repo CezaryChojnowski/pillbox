@@ -58,3 +58,18 @@
 - **When** użytkownik zmienia wartość pola „Dziś" w nagłówku
 - **Then** wszystkie kalkulacje dni pozostałych (`daysLeft`) używają tej daty
 - **And** kolory pilności (czerwony/bursztynowy/zielony) odświeżają się natychmiast
+
+---
+
+## Obszar B: Pory dnia (Dose Times)
+
+### FT-01: Lista pór dnia
+
+**Jako** użytkownik
+**Chcę** widzieć listę pór dnia
+**Aby** wiedzieć dla jakich pór mogę ustawiać dawkowanie leków
+
+**Kryteria akceptacji:**
+- **Given** plan z porami `["Rano", "Wieczór"]`
+- **When** użytkownik otwiera aplikację
+- **Then** w sekcji „Pory dnia" widzi obie pory jako klikalne etykiety
