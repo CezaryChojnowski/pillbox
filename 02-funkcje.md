@@ -73,3 +73,15 @@
 - **Given** plan z porami `["Rano", "Wieczór"]`
 - **When** użytkownik otwiera aplikację
 - **Then** w sekcji „Pory dnia" widzi obie pory jako klikalne etykiety
+
+### FT-02: Dodaj porę dnia
+
+**Jako** użytkownik
+**Chcę** dodać nową porę (np. „Południe", „Noc", „Przed snem")
+**Aby** rozszerzyć schemat dawkowania o pory niestandardowe
+
+**Kryteria akceptacji:**
+- **Given** plan z porami `["Rano", "Wieczór"]`
+- **When** użytkownik klika „+ dodaj porę" i wpisuje „Południe"
+- **Then** lista pór staje się `["Rano", "Wieczór", "Południe"]`
+- **And** dla każdego leku w planie pojawia się nowe pole dawkowania „Południe" z wartością `0`
