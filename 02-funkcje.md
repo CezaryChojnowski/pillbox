@@ -85,3 +85,15 @@
 - **When** użytkownik klika „+ dodaj porę" i wpisuje „Południe"
 - **Then** lista pór staje się `["Rano", "Wieczór", "Południe"]`
 - **And** dla każdego leku w planie pojawia się nowe pole dawkowania „Południe" z wartością `0`
+
+### FT-03: Zmień nazwę pory
+
+**Jako** użytkownik
+**Chcę** zmienić nazwę istniejącej pory
+**Aby** poprawić literówkę lub dostosować nazewnictwo
+
+**Kryteria akceptacji:**
+- **Given** plan z porą „Wieczór"
+- **When** użytkownik klika nazwę „Wieczór" i wpisuje „Wieczorem"
+- **Then** nazwa pory zmienia się w globalnej liście
+- **And** w każdym leku klucz w obiekcie `doses` zmienia się z `"Wieczór"` na `"Wieczorem"`, zachowując wartość
