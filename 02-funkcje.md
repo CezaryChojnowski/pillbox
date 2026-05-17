@@ -97,3 +97,19 @@
 - **When** użytkownik klika nazwę „Wieczór" i wpisuje „Wieczorem"
 - **Then** nazwa pory zmienia się w globalnej liście
 - **And** w każdym leku klucz w obiekcie `doses` zmienia się z `"Wieczór"` na `"Wieczorem"`, zachowując wartość
+
+### FT-04: Usuń porę dnia
+
+**Jako** użytkownik
+**Chcę** usunąć porę, której nie używam
+**Aby** uprościć interfejs
+
+**Kryteria akceptacji:**
+- **Given** plan z 3 porami
+- **When** użytkownik klika ✕ przy nazwie pory i potwierdza
+- **Then** pora znika z listy
+- **And** pole dawkowania tej pory zostaje usunięte ze wszystkich leków
+- **Given** plan z dokładnie 1 porą
+- **When** użytkownik próbuje ją usunąć
+- **Then** wyświetla się komunikat „Musi pozostać co najmniej jedna pora"
+- **And** pora pozostaje na liście
