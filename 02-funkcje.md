@@ -113,3 +113,27 @@
 - **When** użytkownik próbuje ją usunąć
 - **Then** wyświetla się komunikat „Musi pozostać co najmniej jedna pora"
 - **And** pora pozostaje na liście
+
+---
+
+## Obszar C: Leki (Medications)
+
+### FM-01: Dodanie nowego leku
+
+**Jako** użytkownik
+**Chcę** dodać nowy lek do planu
+**Aby** uwzględnić go w kalkulacjach zapasów i kaskadzie
+
+**Kryteria akceptacji:**
+- **Given** plan z dowolną listą leków
+- **When** użytkownik klika „+ Dodaj lek"
+- **Then** na końcu listy pojawia się nowy lek z polami:
+  - nazwa: `"Nowy lek"`
+  - dawka-etykieta: pusta
+  - zapas: `0`
+  - data startu: dzisiejsza
+  - dawkowanie dla każdej pory: `0`
+  - flaga łamania: `false`
+  - kolor: kolejny z palety
+  - notatka: pusta
+- **And** lek otwiera się od razu w trybie edycji
