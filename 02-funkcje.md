@@ -137,3 +137,17 @@
   - kolor: kolejny z palety
   - notatka: pusta
 - **And** lek otwiera się od razu w trybie edycji
+
+### FM-02: Edycja podstawowych pól leku
+
+**Jako** użytkownik
+**Chcę** edytować nazwę, dawkę-etykietę, zapas i datę startu leku
+**Aby** wprowadzić rzeczywiste dane z opakowania i recepty
+
+**Kryteria akceptacji:**
+- **Given** lek w planie
+- **When** użytkownik klika „Edytuj" i zmienia wartość dowolnego pola
+- **Then** wartość zapisuje się natychmiast
+- **And** kalkulacje (kaskada, stan zapasów, daty) odświeżają się natychmiast
+- **And** pole „Zapas" akceptuje tylko liczby nieujemne
+- **And** pole „Data startu" akceptuje datę w formacie ISO
