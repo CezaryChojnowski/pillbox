@@ -151,3 +151,19 @@
 - **And** kalkulacje (kaskada, stan zapasów, daty) odświeżają się natychmiast
 - **And** pole „Zapas" akceptuje tylko liczby nieujemne
 - **And** pole „Data startu" akceptuje datę w formacie ISO
+
+### FM-03: Edycja dawkowania per pora
+
+**Jako** użytkownik
+**Chcę** ustawić ile tabletek zażywać w każdej porze
+**Aby** aplikacja prawidłowo liczyła dzienne zużycie
+
+**Kryteria akceptacji:**
+- **Given** lek z porami „Rano" i „Wieczór"
+- **When** użytkownik wpisuje 2 w polu „Rano" i 1 w polu „Wieczór"
+- **Then** suma dziennego zużycia (`perDay`) wynosi 3
+- **And** kaskada przelicza się z tym zużyciem
+- **Given** lek z flagą `canBreak = false`
+- **Then** pole dawkowania akceptuje tylko liczby całkowite
+- **Given** lek z flagą `canBreak = true`
+- **Then** pole dawkowania akceptuje wartości × 0.5 (krok 0.5)
