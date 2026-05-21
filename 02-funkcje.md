@@ -167,3 +167,16 @@
 - **Then** pole dawkowania akceptuje tylko liczby całkowite
 - **Given** lek z flagą `canBreak = true`
 - **Then** pole dawkowania akceptuje wartości × 0.5 (krok 0.5)
+
+### FM-04: Flaga „można łamać"
+
+**Jako** użytkownik
+**Chcę** oznaczyć lek jako możliwy do łamania na pół
+**Aby** móc dawkować pół tabletki
+
+**Kryteria akceptacji:**
+- **Given** lek z `canBreak = false`
+- **When** użytkownik zaznacza checkbox „Można łamać"
+- **Then** flaga zmienia się na `true`
+- **And** w nagłówku karty leku pojawia się znacznik „łamanie OK"
+- **And** pola dawkowania zmieniają krok na 0.5
