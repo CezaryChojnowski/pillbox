@@ -180,3 +180,16 @@
 - **Then** flaga zmienia się na `true`
 - **And** w nagłówku karty leku pojawia się znacznik „łamanie OK"
 - **And** pola dawkowania zmieniają krok na 0.5
+
+### FM-05: Wybór koloru leku
+
+**Jako** użytkownik
+**Chcę** wybrać kolor identyfikujący lek
+**Aby** szybko rozpoznać go w kaskadzie i kartach stanu
+
+**Kryteria akceptacji:**
+- **Given** lek z domyślnym kolorem
+- **When** użytkownik klika kółko z innym kolorem z palety (10 dostępnych)
+- **Then** kolor leku zmienia się
+- **And** lewy pasek karty leku zmienia kolor
+- **And** kółko z kolejnością na osi kaskady zmienia kolor
