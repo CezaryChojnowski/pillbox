@@ -193,3 +193,15 @@
 - **Then** kolor leku zmienia się
 - **And** lewy pasek karty leku zmienia kolor
 - **And** kółko z kolejnością na osi kaskady zmienia kolor
+
+### FM-06: Notatka do leku
+
+**Jako** użytkownik
+**Chcę** dodać krótką notatkę do leku
+**Aby** zapamiętać szczegóły (np. „brać z posiłkiem", „od 06.05.2026 zmiana dawki")
+
+**Kryteria akceptacji:**
+- **Given** lek bez notatki
+- **When** użytkownik wpisuje tekst w polu „Notatka"
+- **Then** tekst zapisuje się w polu `notes` leku
+- **And** notatka zachowuje się przy eksporcie i imporcie JSON
