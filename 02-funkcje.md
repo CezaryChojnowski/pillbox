@@ -205,3 +205,15 @@
 - **When** użytkownik wpisuje tekst w polu „Notatka"
 - **Then** tekst zapisuje się w polu `notes` leku
 - **And** notatka zachowuje się przy eksporcie i imporcie JSON
+
+### FM-07: Duplikowanie leku
+
+**Jako** użytkownik
+**Chcę** zduplikować istniejący lek
+**Aby** szybko utworzyć wariant (np. ten sam lek w innej dawce)
+
+**Kryteria akceptacji:**
+- **Given** lek o nazwie „Briviact"
+- **When** użytkownik klika ⎘ (duplikuj) przy leku
+- **Then** na końcu listy pojawia się nowa pozycja o nazwie „Briviact (kopia)"
+- **And** kopia ma wszystkie pola identyczne z oryginałem **z wyjątkiem `id`** (nowy unikalny)
