@@ -217,3 +217,15 @@
 - **When** użytkownik klika ⎘ (duplikuj) przy leku
 - **Then** na końcu listy pojawia się nowa pozycja o nazwie „Briviact (kopia)"
 - **And** kopia ma wszystkie pola identyczne z oryginałem **z wyjątkiem `id`** (nowy unikalny)
+
+### FM-08: Usuwanie leku
+
+**Jako** użytkownik
+**Chcę** usunąć lek z planu
+**Aby** zaktualizować plan po odstawieniu leku przez lekarza
+
+**Kryteria akceptacji:**
+- **Given** lek w planie
+- **When** użytkownik klika ✕ przy leku i potwierdza
+- **Then** lek znika z listy
+- **And** wartość w polach „Dokupione" przypisana do tego leku zostaje wyczyszczona
