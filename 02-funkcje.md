@@ -229,3 +229,20 @@
 - **When** użytkownik klika ✕ przy leku i potwierdza
 - **Then** lek znika z listy
 - **And** wartość w polach „Dokupione" przypisana do tego leku zostaje wyczyszczona
+
+### FM-09: Zmiana kolejności leków
+
+**Jako** użytkownik
+**Chcę** zmienić kolejność leków na liście
+**Aby** uporządkować je według ważności lub alfabetu
+
+**Kryteria akceptacji:**
+- **Given** lek nie jest pierwszy ani ostatni na liście
+- **When** użytkownik klika ▲
+- **Then** lek zamienia się miejscami z poprzednim
+- **When** użytkownik klika ▼
+- **Then** lek zamienia się miejscami z następnym
+- **Given** lek jest pierwszy
+- **Then** przycisk ▲ jest niedostępny
+- **Given** lek jest ostatni
+- **Then** przycisk ▼ jest niedostępny
