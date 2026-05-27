@@ -246,3 +246,22 @@
 - **Then** przycisk ▲ jest niedostępny
 - **Given** lek jest ostatni
 - **Then** przycisk ▼ jest niedostępny
+
+---
+
+## Obszar D: Kalkulacje i widoki (Calculations)
+
+### FC-01: Sekcja „Dawkowanie dzienne"
+
+**Jako** użytkownik
+**Chcę** widzieć jakie leki zażywać w każdej porze dnia
+**Aby** wiedzieć co wziąć rano, co wieczorem itd.
+
+**Kryteria akceptacji:**
+- **Given** plan z lekami mającymi dawkowanie > 0 dla danej pory
+- **When** użytkownik otwiera aplikację
+- **Then** w sekcji „Dawkowanie dzienne" pojawia się karta dla każdej pory
+- **And** w karcie wymienione są tylko leki z dawkowaniem > 0 dla tej pory
+- **And** dla każdego leku pokazana jest liczba tabletek na tę porę
+- **Given** pora bez żadnego leku z dawkowaniem > 0
+- **Then** karta dla tej pory **nie jest** wyświetlana
