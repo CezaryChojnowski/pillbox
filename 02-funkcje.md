@@ -265,3 +265,20 @@
 - **And** dla każdego leku pokazana jest liczba tabletek na tę porę
 - **Given** pora bez żadnego leku z dawkowaniem > 0
 - **Then** karta dla tej pory **nie jest** wyświetlana
+
+### FC-02: Karty „Stan zapasów"
+
+**Jako** użytkownik
+**Chcę** szybko zobaczyć stan każdego leku
+**Aby** wiedzieć który kończy się pierwszy
+
+**Kryteria akceptacji:**
+- **Given** plan z lekami
+- **When** użytkownik otwiera aplikację
+- **Then** sekcja „Stan zapasów" pokazuje karty leków posortowane od najpilniejszego (najwcześniejsza data wyczerpania)
+- **And** każda karta zawiera: numer kolejności, etykietę pilności, nazwę, dawkę, zapas, dzienne zużycie, liczbę dni starczania, ostatni dzień, datę zakupu
+- **And** karta ma kolor lewej krawędzi zgodny z kolorem leku
+- **And** tło karty ma kolor zgodny z pilnością:
+  - czerwony, jeśli `daysLeft < 30`
+  - bursztynowy, jeśli `30 ≤ daysLeft < 90`
+  - zielony, jeśli `daysLeft ≥ 90` lub null
