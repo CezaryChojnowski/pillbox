@@ -282,3 +282,17 @@
   - czerwony, jeśli `daysLeft < 30`
   - bursztynowy, jeśli `30 ≤ daysLeft < 90`
   - zielony, jeśli `daysLeft ≥ 90` lub null
+
+### FC-03: Kaskada wyczerpania
+
+**Jako** użytkownik
+**Chcę** widzieć oś czasu pokazującą kolejność wyczerpywania zapasów
+**Aby** zaplanować wizyty w aptece
+
+**Kryteria akceptacji:**
+- **Given** plan z lekami
+- **When** użytkownik otwiera aplikację
+- **Then** sekcja „Kaskada wyczerpania" pokazuje listę leków posortowaną od najwcześniejszej daty wyczerpania
+- **And** każdy element zawiera: numer kolejności, datę ostatniego dnia, dzień cyklu, nazwę, dawkę, deadline zakupu
+- **And** elementy są połączone pionową linią (oś czasu)
+- **And** numer kolejności ma kolor zgodny z kolorem leku
