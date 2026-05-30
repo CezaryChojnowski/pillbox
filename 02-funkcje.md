@@ -296,3 +296,15 @@
 - **And** każdy element zawiera: numer kolejności, datę ostatniego dnia, dzień cyklu, nazwę, dawkę, deadline zakupu
 - **And** elementy są połączone pionową linią (oś czasu)
 - **And** numer kolejności ma kolor zgodny z kolorem leku
+
+### FC-04: Sortowanie kaskady i kart stanu zapasów
+
+**Jako** użytkownik
+**Chcę** żeby leki były posortowane według daty wyczerpania
+**Aby** widzieć w kolejności urgentności
+
+**Kryteria akceptacji:**
+- **Given** lista leków z różnymi datami wyczerpania
+- **When** użytkownik otwiera sekcję „Stan zapasów" lub „Kaskada"
+- **Then** leki są posortowane rosnąco po `lastDay`
+- **And** leki bez daty wyczerpania (zerowe dawkowanie) są wykluczone z obu sekcji
