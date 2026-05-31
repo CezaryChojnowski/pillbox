@@ -308,3 +308,21 @@
 - **When** użytkownik otwiera sekcję „Stan zapasów" lub „Kaskada"
 - **Then** leki są posortowane rosnąco po `lastDay`
 - **And** leki bez daty wyczerpania (zerowe dawkowanie) są wykluczone z obu sekcji
+
+---
+
+## Obszar E: Symulator zakupów (Purchase Simulator)
+
+### FS-01: Pole „Dokupione" per lek
+
+**Jako** użytkownik
+**Chcę** wpisać liczbę tabletek do dokupienia
+**Aby** zobaczyć jak zakup wpłynie na kaskadę
+
+**Kryteria akceptacji:**
+- **Given** lek z zapasem 100 i dziennym zużyciem 2 (50 dni starczania)
+- **When** użytkownik wpisuje 60 w polu „Dokupione"
+- **Then** wartość `total` rośnie do 160
+- **And** wartość `fullDays` rośnie do 80
+- **And** karta „Stan zapasów" pokazuje „100 +60 tab" w polu „Masz"
+- **And** kaskada przelicza się natychmiast
