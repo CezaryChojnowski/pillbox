@@ -326,3 +326,19 @@
 - **And** wartość `fullDays` rośnie do 80
 - **And** karta „Stan zapasów" pokazuje „100 +60 tab" w polu „Masz"
 - **And** kaskada przelicza się natychmiast
+
+### FS-02: Wylicz pełny cykl
+
+**Jako** użytkownik
+**Chcę** jednym kliknięciem zaplanować zakup wyrównujący wszystkie leki
+**Aby** kupić wszystko za jedną wizytą i wyzerować resztki
+
+**Kryteria akceptacji:**
+- **Given** plan z 5 lekami o różnych zapasach (lek A starczy 20 dni, B 110 dni, C 113 dni, D 122 dni, E 149 dni)
+- **When** użytkownik klika „Wylicz: pełny cykl"
+- **Then** wybierany jest lek o najpóźniejszej dacie wyczerpania (E, 149 dni) jako kotwica
+- **And** dla każdego z pozostałych leków pole „Dokupione" wypełniane jest liczbą:
+  - `Math.ceil(totalDni × perDay - stock)`
+  - gdzie `totalDni` = liczba dni od `startDate` leku do `targetEndDate`
+- **And** dla leku-kotwicy pole „Dokupione" pozostaje 0 (nie potrzebuje uzupełnienia)
+- **And** wszystkie leki po zakupie kończą się tego samego dnia (`targetEndDate`)
