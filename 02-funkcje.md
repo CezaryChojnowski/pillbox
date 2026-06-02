@@ -342,3 +342,15 @@
   - gdzie `totalDni` = liczba dni od `startDate` leku do `targetEndDate`
 - **And** dla leku-kotwicy pole „Dokupione" pozostaje 0 (nie potrzebuje uzupełnienia)
 - **And** wszystkie leki po zakupie kończą się tego samego dnia (`targetEndDate`)
+
+### FS-03: Wyzeruj zakupy
+
+**Jako** użytkownik
+**Chcę** wyzerować wszystkie pola „Dokupione"
+**Aby** zacząć symulację od czystego stanu
+
+**Kryteria akceptacji:**
+- **Given** pola „Dokupione" z dowolnymi wartościami
+- **When** użytkownik klika „Wyzeruj"
+- **Then** wszystkie pola „Dokupione" przyjmują wartość 0
+- **And** kaskada pokazuje stan jak gdyby nie było planowanych zakupów
