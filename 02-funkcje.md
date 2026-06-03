@@ -354,3 +354,19 @@
 - **When** użytkownik klika „Wyzeruj"
 - **Then** wszystkie pola „Dokupione" przyjmują wartość 0
 - **And** kaskada pokazuje stan jak gdyby nie było planowanych zakupów
+
+---
+
+## Obszar F: Import / Eksport (Data Portability)
+
+### FI-01: Eksport JSON do pliku
+
+**Jako** użytkownik
+**Chcę** pobrać plik JSON z planem
+**Aby** mieć kopię zapasową
+
+**Kryteria akceptacji:**
+- **When** użytkownik klika „Eksportuj JSON"
+- **Then** przeglądarka pobiera plik `plan-apteczny-{YYYY-MM-DD}.json`
+- **And** zawartość pliku to obiekt JSON z polami `patient`, `doseTimes`, `medications`
+- **And** JSON jest sformatowany czytelnie (pretty-print, indent 2)
