@@ -370,3 +370,18 @@
 - **Then** przeglądarka pobiera plik `plan-apteczny-{YYYY-MM-DD}.json`
 - **And** zawartość pliku to obiekt JSON z polami `patient`, `doseTimes`, `medications`
 - **And** JSON jest sformatowany czytelnie (pretty-print, indent 2)
+
+### FI-02: Import JSON z pliku
+
+**Jako** użytkownik
+**Chcę** wczytać plik JSON
+**Aby** odtworzyć plan z kopii zapasowej lub zaimportować plan z innego urządzenia
+
+**Kryteria akceptacji:**
+- **When** użytkownik klika „Wczytaj plik" i wybiera prawidłowy plik JSON
+- **Then** plan zastępuje aktualny stan
+- **And** wszystkie 5 leków, pory dnia i nazwa pacjenta są odtworzone
+- **Given** plik z brakującymi polami w lekach (np. brak `color`)
+- **Then** brakujące pola są uzupełniane domyślnymi wartościami
+- **Given** plik niepoprawny (nie JSON, brak pola `medications`)
+- **Then** wyświetla się komunikat błędu, plan pozostaje bez zmian
