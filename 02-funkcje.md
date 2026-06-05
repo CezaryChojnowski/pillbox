@@ -385,3 +385,18 @@
 - **Then** brakujące pola są uzupełniane domyślnymi wartościami
 - **Given** plik niepoprawny (nie JSON, brak pola `medications`)
 - **Then** wyświetla się komunikat błędu, plan pozostaje bez zmian
+
+### FI-03: Import JSON z wklejonego tekstu
+
+**Jako** użytkownik
+**Chcę** wkleić JSON jako tekst
+**Aby** zaimportować plan z aplikacji, w której nie ma dostępu do plików (np. webmail, czat)
+
+**Kryteria akceptacji:**
+- **When** użytkownik klika „Wklej JSON"
+- **Then** otwiera się modal z polem tekstowym
+- **When** użytkownik wkleja prawidłowy JSON i klika „Zastosuj"
+- **Then** plan zostaje zaktualizowany, modal się zamyka
+- **Given** wklejony tekst nie jest prawidłowym JSON-em
+- **Then** w modalu wyświetla się komunikat błędu
+- **And** modal pozostaje otwarty, użytkownik może poprawić tekst
