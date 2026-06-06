@@ -400,3 +400,19 @@
 - **Given** wklejony tekst nie jest prawidłowym JSON-em
 - **Then** w modalu wyświetla się komunikat błędu
 - **And** modal pozostaje otwarty, użytkownik może poprawić tekst
+
+---
+
+## Obszar G: Persystencja (Auto-save)
+
+### FA-01: Automatyczny zapis stanu
+
+**Jako** użytkownik
+**Chcę** żeby moje zmiany zapisywały się automatycznie
+**Aby** nie tracić danych przy zamknięciu przeglądarki
+
+**Kryteria akceptacji:**
+- **Given** użytkownik wprowadza dowolną zmianę (lek, pora, nazwa, „Dziś", „Dokupione")
+- **When** zmiana zostaje zaakceptowana
+- **Then** stan aplikacji (`config`, `today`, `purchases`) zostaje zapisany w lokalnym storage przeglądarki
+- **And** brak komunikatu o zapisie (zapis cichy, w tle)
