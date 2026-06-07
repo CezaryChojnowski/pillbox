@@ -416,3 +416,18 @@
 - **When** zmiana zostaje zaakceptowana
 - **Then** stan aplikacji (`config`, `today`, `purchases`) zostaje zapisany w lokalnym storage przeglądarki
 - **And** brak komunikatu o zapisie (zapis cichy, w tle)
+
+### FA-02: Wczytanie stanu przy starcie
+
+**Jako** użytkownik
+**Chcę** żeby aplikacja pamiętała mój plan między sesjami
+**Aby** nie wprowadzać go ponownie
+
+**Kryteria akceptacji:**
+- **Given** w lokalnym storage istnieje zapisany stan z poprzedniej sesji
+- **When** użytkownik otwiera aplikację
+- **Then** aplikacja wczytuje zapisany stan
+- **And** wyświetla zapisany plan, nie domyślny
+- **Given** brak zapisanego stanu w lokalnym storage
+- **When** użytkownik otwiera aplikację
+- **Then** aplikacja pokazuje plan domyślny (Pacjentka)
